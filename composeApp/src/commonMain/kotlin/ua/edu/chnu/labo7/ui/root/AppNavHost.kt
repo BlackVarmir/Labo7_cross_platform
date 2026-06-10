@@ -1,12 +1,12 @@
-package ua.edu.chnu.labo6.ui.root
+package ua.edu.chnu.labo7.ui.root
 
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.Modifier
 import androidx.navigation.NavHostController
 import androidx.navigation.compose.NavHost
 import androidx.navigation.compose.composable
-import ua.edu.chnu.labo6.ui.about.AboutPage
-import ua.edu.chnu.labo6.ui.home.HomePage
+import ua.edu.chnu.labo7.ui.about.AboutPage
+import ua.edu.chnu.labo7.ui.home.HomePage
 
 @Composable
 fun AppNavHost(

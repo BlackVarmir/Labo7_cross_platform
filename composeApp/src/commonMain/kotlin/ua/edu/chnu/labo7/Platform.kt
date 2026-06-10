@@ -1,4 +1,4 @@
-package ua.edu.chnu.labo6
+package ua.edu.chnu.labo7
 
 /**
  * Platform-specific API.

@@ -1,4 +1,4 @@
-package ua.edu.chnu.labo6.ui.root
+package ua.edu.chnu.labo7.ui.root
 
 import androidx.compose.foundation.layout.WindowInsets
 import androidx.compose.foundation.layout.fillMaxSize
@@ -8,11 +8,11 @@ import androidx.compose.material3.Scaffold
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.Modifier
 import androidx.navigation.compose.rememberNavController
-import ua.edu.chnu.labo6.ui.theme.Labo6Theme
+import ua.edu.chnu.labo7.ui.theme.Labo7Theme
 
 @Composable
 fun AppScaffold() {
-    Labo6Theme {
+    Labo7Theme {
         val navController = rememberNavController()
 
         Scaffold(contentWindowInsets = WindowInsets.ime) {

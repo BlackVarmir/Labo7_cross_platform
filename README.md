@@ -1,4 +1,4 @@
-# Labo6_cross_platform
+# Labo7_cross_platform
 
 Kotlin Multiplatform (Compose Multiplatform) project for **Лабораторна робота №6**.
 
@@ -10,7 +10,7 @@ Targets: **Android**, **Desktop (JVM)**, **iOS** (iOS builds require macOS + Xco
 2. **Custom theme (colors + fonts)** — `ui/theme/`:
    - `Color.kt` — custom light/dark color palette.
    - `Type.kt` — custom `Typography` (serif headings, sans-serif body, monospace technical values).
-   - `Theme.kt` — `Labo6Theme` wrapping `MaterialTheme`, applied at the root in `AppScaffold`.
+   - `Theme.kt` — `Labo7Theme` wrapping `MaterialTheme`, applied at the root in `AppScaffold`.
 3. **Logging library** — [Kermit](https://github.com/touchlab/Kermit) (`co.touchlab:kermit`), used in `logSystemInfo()`.
 4. **Platform-specific API** — `expect class Platform` / `ScreenInfo` in `commonMain`, with `actual` implementations per platform that read real system information:
    - `Platform.android.kt` — `Build`, `Resources.displayMetrics`.

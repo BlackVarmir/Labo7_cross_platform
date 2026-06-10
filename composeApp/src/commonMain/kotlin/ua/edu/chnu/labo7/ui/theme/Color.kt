@@ -1,8 +1,8 @@
-package ua.edu.chnu.labo6.ui.theme
+package ua.edu.chnu.labo7.ui.theme
 
 import androidx.compose.ui.graphics.Color
 
-// Custom brand palette for Labo6_cross_platform.
+// Custom brand palette for Labo7_cross_platform.
 
 // Light theme
 val PrimaryLight = Color(0xFF2E5BFF)

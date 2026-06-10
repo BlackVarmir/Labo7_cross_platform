@@ -1,4 +1,4 @@
-package ua.edu.chnu.labo6.ui.about
+package ua.edu.chnu.labo7.ui.about
 
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.fillMaxSize
@@ -20,7 +20,7 @@ import androidx.compose.runtime.remember
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.tooling.preview.Preview
 import androidx.compose.ui.unit.dp
-import ua.edu.chnu.labo6.Platform
+import ua.edu.chnu.labo7.Platform
 import kotlin.math.max
 import kotlin.math.min
 

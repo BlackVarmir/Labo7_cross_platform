@@ -1,4 +1,4 @@
-package ua.edu.chnu.labo6.ui.theme
+package ua.edu.chnu.labo7.ui.theme
 
 import androidx.compose.material3.Typography
 import androidx.compose.ui.text.TextStyle

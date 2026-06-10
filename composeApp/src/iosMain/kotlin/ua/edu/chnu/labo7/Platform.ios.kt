@@ -1,4 +1,4 @@
-package ua.edu.chnu.labo6
+package ua.edu.chnu.labo7
 
 import co.touchlab.kermit.Logger
 import kotlinx.cinterop.ExperimentalForeignApi

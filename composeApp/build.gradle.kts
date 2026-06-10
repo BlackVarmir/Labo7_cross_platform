@@ -62,11 +62,11 @@ kotlin {
 }
 
 android {
-    namespace = "ua.edu.chnu.labo6"
+    namespace = "ua.edu.chnu.labo7"
     compileSdk = libs.versions.android.compileSdk.get().toInt()
 
     defaultConfig {
-        applicationId = "ua.edu.chnu.labo6"
+        applicationId = "ua.edu.chnu.labo7"
         minSdk = libs.versions.android.minSdk.get().toInt()
         targetSdk = libs.versions.android.targetSdk.get().toInt()
         versionCode = 1
@@ -94,11 +94,11 @@ dependencies {
 
 compose.desktop {
     application {
-        mainClass = "ua.edu.chnu.labo6.MainKt"
+        mainClass = "ua.edu.chnu.labo7.MainKt"
 
         nativeDistributions {
             targetFormats(TargetFormat.Dmg, TargetFormat.Msi, TargetFormat.Deb)
-            packageName = "ua.edu.chnu.labo6"
+            packageName = "ua.edu.chnu.labo7"
             packageVersion = "1.0.0"
         }
     }

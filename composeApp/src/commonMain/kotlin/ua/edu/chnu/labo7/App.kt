@@ -1,8 +1,8 @@
-package ua.edu.chnu.labo6
+package ua.edu.chnu.labo7
 
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.tooling.preview.Preview
-import ua.edu.chnu.labo6.ui.root.AppScaffold
+import ua.edu.chnu.labo7.ui.root.AppScaffold
 
 @Composable
 @Preview

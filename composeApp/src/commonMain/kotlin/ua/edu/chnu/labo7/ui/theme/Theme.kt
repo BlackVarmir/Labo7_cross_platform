@@ -1,4 +1,4 @@
-package ua.edu.chnu.labo6.ui.theme
+package ua.edu.chnu.labo7.ui.theme
 
 import androidx.compose.foundation.isSystemInDarkTheme
 import androidx.compose.material3.MaterialTheme
@@ -37,7 +37,7 @@ private val DarkColors = darkColorScheme(
 )
 
 @Composable
-fun Labo6Theme(
+fun Labo7Theme(
     darkTheme: Boolean = isSystemInDarkTheme(),
     content: @Composable () -> Unit,
 ) {

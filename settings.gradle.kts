@@ -1,4 +1,4 @@
-rootProject.name = "Labo6_cross_platform"
+rootProject.name = "Labo7_cross_platform"
 enableFeaturePreview("TYPESAFE_PROJECT_ACCESSORS")
 
 pluginManagement {

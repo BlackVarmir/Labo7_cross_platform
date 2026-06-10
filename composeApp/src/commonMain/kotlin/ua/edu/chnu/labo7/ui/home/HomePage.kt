@@ -1,4 +1,4 @@
-package ua.edu.chnu.labo6.ui.home
+package ua.edu.chnu.labo7.ui.home
 
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
@@ -35,7 +35,7 @@ private fun Toolbar(
     onAboutButtonClick: () -> Unit,
 ) {
     TopAppBar(
-        title = { Text(text = "Labo6 Cross Platform") },
+        title = { Text(text = "Labo7 Cross Platform") },
         actions = {
             IconButton(onClick = onAboutButtonClick) {
                 Icon(

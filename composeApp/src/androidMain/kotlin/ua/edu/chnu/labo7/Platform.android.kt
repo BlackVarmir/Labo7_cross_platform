@@ -1,18 +1,19 @@
-package ua.edu.chnu.labo6
+package ua.edu.chnu.labo7
 
+import android.content.res.Resources
+import android.os.Build
 import co.touchlab.kermit.Logger
-import java.awt.Toolkit
+import kotlin.math.round
 
 actual class Platform actual constructor() {
     actual val osName: String
-        get() = System.getProperty("os.name") ?: "Desktop"
+        get() = "Android"
     actual val osVersion: String
-        get() = System.getProperty("os.version") ?: "---"
+        get() = "${Build.VERSION.RELEASE} (API ${Build.VERSION.SDK_INT})"
     actual val deviceModel: String
-        get() = "Desktop (JVM ${System.getProperty("java.version")})"
+        get() = "${Build.MANUFACTURER} ${Build.MODEL}"
     actual val cpuType: String
-        get() = System.getProperty("os.arch") ?: "---"
-
+        get() = Build.SUPPORTED_ABIS.firstOrNull() ?: "---"
     actual val screen: ScreenInfo
         get() = ScreenInfo()
 
@@ -23,12 +24,12 @@ actual class Platform actual constructor() {
 
 actual class ScreenInfo actual constructor() {
 
-    private val screenSize = Toolkit.getDefaultToolkit().screenSize
+    private val metrics = Resources.getSystem().displayMetrics
 
     actual val width: Int
-        get() = screenSize.width
+        get() = metrics.widthPixels
     actual val height: Int
-        get() = screenSize.height
+        get() = metrics.heightPixels
     actual val density: Int?
-        get() = null
+        get() = round(metrics.density).toInt()
 }
