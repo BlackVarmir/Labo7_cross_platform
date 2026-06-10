@@ -16,24 +16,19 @@ import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Text
 import androidx.compose.material3.TopAppBar
 import androidx.compose.runtime.Composable
-import androidx.compose.runtime.remember
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.tooling.preview.Preview
 import androidx.compose.ui.unit.dp
-import ua.edu.chnu.labo7.Platform
-import kotlin.math.max
-import kotlin.math.min
+import androidx.lifecycle.viewmodel.compose.viewModel
 
 @Composable
 fun AboutPage(
     onUpButtonClick: () -> Unit,
+    viewModel: AboutViewModel = viewModel { AboutViewModel() },
 ) {
-    // Collect platform info once and log it via the logging library.
-    val platform = remember { Platform().also { it.logSystemInfo() } }
-
     Column {
         Toolbar(onUpButtonClick = onUpButtonClick)
-        ContentView(platform = platform)
+        ContentView(items = viewModel.items)
     }
 }
 
@@ -56,33 +51,12 @@ private fun Toolbar(
 }
 
 @Composable
-private fun ContentView(platform: Platform) {
-    val items = makeItems(platform)
-
+private fun ContentView(items: List<AboutItem>) {
     LazyColumn(modifier = Modifier.fillMaxSize()) {
         items(items) { row ->
-            RowView(title = row.first, subtitle = row.second)
+            RowView(title = row.title, subtitle = row.value)
         }
     }
-}
-
-private fun makeItems(platform: Platform): List<Pair<String, String>> {
-    val items = mutableListOf(
-        Pair("Operating System", "${platform.osName} ${platform.osVersion}"),
-        Pair("Device", platform.deviceModel),
-        Pair("CPU", platform.cpuType),
-    )
-
-    val max = max(platform.screen.width, platform.screen.height)
-    val min = min(platform.screen.width, platform.screen.height)
-
-    var displayInfo = "${max}×${min}"
-    platform.screen.density?.let {
-        displayInfo += " @${it}x"
-    }
-    items.add(Pair("Display", displayInfo))
-
-    return items
 }
 
 @Composable
@@ -110,5 +84,12 @@ private fun RowView(
 @Preview(showBackground = true)
 @Composable
 private fun AboutPreview() {
-    AboutPage {}
+    ContentView(
+        items = listOf(
+            AboutItem("Operating System", "Android 14"),
+            AboutItem("Device", "Pixel 8"),
+            AboutItem("CPU", "arm64-v8a"),
+            AboutItem("Display", "2400×1080 @2.625x"),
+        )
+    )
 }
